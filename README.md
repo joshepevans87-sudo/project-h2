@@ -1,4 +1,4 @@
-# Project H₂
+![Project H2](H2_Banner.png)
 ### High-Efficiency Hybrid Intelligence
 **Powered by Promeo**
 
@@ -21,7 +21,16 @@ Windows Desktop Edition v1.5 | Experimental prototype
 - Business operations dashboards
 - Controlled local scheduling
 - Mission Control
+## Application Previews
 
+### Desktop Edition
+![Desktop Edition](01_Desktop.png)
+
+### Mission Control
+![Mission Control](02_Mission_Control.png)
+
+### Intelligence Command Center
+![Intelligence Command Center](03_Command_Center.png)
 ## Preliminary benchmark
 
 | Measurement | Result |
