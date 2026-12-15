@@ -8,22 +8,20 @@
 
 Develop a local-first intelligent operational layer that improves the efficiency, reliability and affordability of AI-assisted workflows while preserving human authority.
 
-## Current development
+## Development status · December 15, 2026
 
-Windows Desktop Edition v1.5 | Experimental prototype
+Project H₂ is a local-first workflow reliability prototype. It is designed to reuse verified work, preserve a checkpoint when a task is blocked, and show the operator what to do next.
 
-### Implemented capabilities
+| Checkpoint | What was verified | What remains open |
+|---|---|---|
+| Functional F2 | Windows GUI routes: 15/15. Windows host-journal tests: 9/9 after a test-harness correction. | These results apply to F2, not later candidates. They do not establish production readiness. |
+| Build Around the Blockers candidate | An isolated offline CLI candidate passed 45/45 Linux tests. The sample resumed eligible work while leaving an approval-gated step on hold. | Native Windows validation of this candidate and owner review of the workflow are pending. |
 
-- Intelligence Command Center
-- Authenticated reuse of verified results
-- Local integrity verification
-- Inventory intelligence
-- Business operations dashboards
-- Controlled local scheduling
-- Mission Control
+The candidate uses local sample actions only. It does not grant permissions, run an unattended production workflow, or perform external actions. Real-world time and API-credit savings have not been measured.
+
 ## Application Previews
 
-### Desktop Edition
+### Desktop Edition (v1.5 preview)
 ![Desktop Edition](01_Desktop.png)
 
 ### Mission Control
@@ -31,7 +29,7 @@ Windows Desktop Edition v1.5 | Experimental prototype
 
 ### Intelligence Command Center
 ![Intelligence Command Center](03_Command_Center.png)
-## Preliminary benchmark
+## Earlier synthetic benchmark
 
 | Measurement | Result |
 |---|---:|
@@ -45,12 +43,12 @@ These results represent a controlled synthetic workload, not universal performan
 
 - Security hardening and recovery
 - Operational analytics
-- Predictive execution
+- Validate predictive recommendations on an actual workflow
 - Automated workflow optimization
 - OpenClaw interoperability
 - Cross-platform compatibility
 - Real-world performance validation
-- Deployment-ready application
+- Simplify the first-run experience and validate release gates before distribution
 
 ## Collaboration
 
