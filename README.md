@@ -21,6 +21,19 @@ The candidate uses local sample actions only. It does not grant permissions, run
 
 December 17, 2026: A clean Windows 11 test verified that the H₂ prototype opened and restored a saved sample after restart. This was private acceptance testing, not a public release or a measurement of time or API-credit savings. The application and source remain private.
 
+## Local continuity benchmark · December 9, 2026
+
+H₂ is designed to be an AI scribe: log the actions it runs, record outcomes and decisions, and reuse verified work when it still applies. The goal is to cut unnecessary paid calls and answer repeated questions quickly from local records.
+
+The baseline simulated a break in continuity between tasks: each request started fresh instead of carrying the prior work forward.
+
+| Repeated local analytics | Fresh process per request | H₂ analytics kept loaded |
+|---|---:|---:|
+| Median response time | 150.4 ms | 16.9 ms |
+| Total across five requests, including setup | 762.1 ms | 129.9 ms |
+
+The median response was **8.9× faster** with the local analytics engine kept loaded. Five trials per strategy ran in alternating order, with 11 matching outputs. This prototype test made zero paid API calls; actual API-credit savings were not measured.
+
 ## Application Previews
 
 ### Desktop Edition (v1.5 preview)
