@@ -6,7 +6,17 @@
 
 ## Mission
 
-Develop a local-first intelligent operational layer that improves the efficiency, reliability and affordability of AI-assisted workflows while preserving human authority.
+**H₂ is a mission auditor and AI scribe that works alongside ChatGPT.** ChatGPT helps do the work. H₂ keeps an evidence-backed record of what was agreed, what changed, what passed verification, and what still needs attention. It preserves the mission across sessions so the operator does not have to start over.
+
+## Proposed mission workflow
+
+1. **Define success.** Record the desired outcome, deadline, budget, available evidence, and what will count as done.
+2. **Audit the plan.** Explain the main risks, why they matter, what would reduce them, and what remains uncertain. Identify difficulty, required skills, and the documents, records, or approvals needed for a more reliable assessment.
+3. **Compare routes.** Recommend the best supported workflow for the mission's constraints. Show estimated time ranges to meaningful checkpoints, with the assumptions and dependencies that could change them.
+4. **Keep work moving.** Record decisions, results, and the next action. If a step needs human approval or missing evidence, pause that step and keep independent, authorized work moving. Reassess when new evidence changes the plan.
+5. **Verify completion.** Check the evidence against the original success criteria. Report what passed, what is still open, and any approvals still owed. Keep the mission ready to resume if it cannot be completed yet.
+
+This is the intended product workflow, not a claim that every capability is released. H₂ works with evidence the operator authorizes; it does not assume access to every chat or act outside approval gates.
 
 ## Current development
 
@@ -56,6 +66,7 @@ These results represent a controlled synthetic workload, not universal performan
 
 ## Roadmap
 
+- Verify one end-to-end mission audit, from intake and risk assessment through checkpoint updates, restart recovery, approval handling, and evidence-backed completion
 - Security hardening and recovery
 - Operational analytics
 - Predictive execution
