@@ -19,6 +19,8 @@ Project H₂ is a local-first workflow reliability prototype. It is designed to 
 
 The candidate uses local sample actions only. It does not grant permissions, run an unattended production workflow, or perform external actions. Real-world time and API-credit savings have not been measured.
 
+December 17, 2026: A clean Windows 11 test verified that the H₂ prototype opened and restored a saved sample after restart. This was private acceptance testing, not a public release or a measurement of time or API-credit savings. The application and source remain private.
+
 ## Application Previews
 
 ### Desktop Edition (v1.5 preview)
